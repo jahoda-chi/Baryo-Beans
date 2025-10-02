@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="menu-1.css">
+  <link rel="stylesheet" href="menumobile.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="desktop">
+      <div class="main-header-wrapper">
+        <img src="img/Baryobeans.png" alt="Cafe Logo" class="header-logo">
+        <nav class="nav-bar-container">
+          <a href="index.html" class="nav-link home-link">HOME</a>
+          <a href="#coffee" class="nav-link menu-link">MENU</a>
+          <a href="events.html" class="nav-link events-link">EVENTS</a>
+          <div class="search-icon-container">
+            <img src="img/search.png" alt="Search" class="search-icon">
+          </div>
+        </nav>
+      </div>
+      <div class="hero-content">
+        <p>Your taste journey begins here.</p>
+        <h1>Indulge in the classic <span class="highlight">cafe tradition.</span></h1>
+        <p>Explore our handcrafted drinks and oven-fresh breads, exclusively made for you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="gradient-banner">
+      <p>EXPLORE OUR MENU</p>
+    </div> 
+  </section>
+
+  <section class="menu">
+    <div class="menu-box">
+
+      <div class="label-banner" id="coffee">
+        <h2>SIGNATURE COFFEE</h2>
+      </div>
+      <div class="slider-box">
+        <input type="checkbox" id="coffeeToggle" class="toggle-check">
+        <div class="options-container">
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/barako.jpg" alt="Barako Coffee" class="inside-img">
+              <h3>BARAKO PURO</h3>
+              <p>Strong, bold, and nutty coffee originated in Batangas.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱140</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/arnibal.jpg" alt="Kape Arnibal" class="inside-img">
+              <h3>KAPE ARNIBAL</h3>
+              <p>Baryo bean's version of caramel macchiato with a Filipino Twist.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱170</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/spanish.png" alt="Spanish Latte" class="inside-img">
+              <h3>SPANISH LATTE</h3>
+              <p>Smooth espresso with creamy milk, finished with a golden caramel drizzle.</p>
+            </div>
+          </div>
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱170</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/spanish.png" alt="Spanish Latte" class="inside-img">
+              <h3>SPANISH LATTE</h3>
+              <p>Smooth espresso with creamy milk, finished with a golden caramel drizzle.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱150</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/baryo.png" alt="Baryo Kape" class="inside-img">
+              <h3>BARYO KAPE</h3>
+              <p>Strong, creamy, with a smooth roasted finish — our signature blend.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱150</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/kanela.png" alt="Kanela" class="inside-img">
+              <h3>KAPE KANELA</h3>
+              <p>Cinnamon latte, warm and subtly spiced.</p>
+            </div>
+          </div>
+        </div>
+        <label for="coffeeToggle" class="toggle-btn"></label>
+      </div>
+
+      <div class="label-banner" id="tea">
+        <h2>TEA AND FRAPPE</h2>
+      </div>
+      <div class="slider-box">
+        <input type="checkbox" id="teaToggle" class="toggle-check">
+        <div class="options-container">
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱140</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/trinidad.jpg" alt="Trinidad" class="inside-img">
+              <h3>LA TRINIDAD</h3>
+              <p>Strawberry frappe made with fresh Baguio-grown berries.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱140</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/matcha.jpg" alt="Matcha" class="inside-img">
+              <h3>MATCHA FRAPPE</h3>
+              <p>Hand-whisked matcha, blended over ice for a cool, earthy sip.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱110</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/pandan.jpg" alt="Pandan" class="inside-img">
+              <h3>PANDAN TEA</h3>
+              <p>Iced pandan-infused tea with a light, floral finish.</p>
+            </div>
+          </div>
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱110</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/pandan.jpg" alt="Pandan" class="inside-img">
+              <h3>PANDAN TEA</h3>
+              <p>Iced pandan-infused tea with a light, floral finish.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱140</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/tsokolate.png" alt="Tsoko" class="inside-img">
+              <h3>TSOKO FRAPPE</h3>
+              <p>Chocolate-flavored frappe topped with whipped cream and a chocolate chip.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱110</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/salabat.png" alt="Salabat" class="inside-img">
+              <h3>SALABAT TEA</h3>
+              <p>A warm blend of ginger, honey, and calamansi.</p>
+            </div>
+          </div>
+        </div>
+        <label for="teaToggle" class="toggle-btn"></label>
+      </div>
+
+      <div class="label-banner" id="pastry">
+        <h2>PASTRIES</h2>
+      </div>
+      <div class="slider-box">
+        <input type="checkbox" id="pastryToggle" class="toggle-check">
+        <div class="options-container">
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱110</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/pandesal.jpg" alt="Pandesal" class="inside-img">
+              <h3>BARYO PANDESAL</h3>
+              <p>Freshly baked bread roll, a signature pastry of baryo beans.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/ensaymada.jpg" alt="Ensaymada" class="inside-img">
+              <h3>ENSAYMADA</h3>
+              <p>Fluffy pastry topped with butter, sugar, and cheese.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/empanada.jpg" alt="Empanada" class="inside-img">
+              <h3>EMPANADA</h3>
+              <p>Classic Filipino pastry stuffed with meat fillings.</p>
+            </div>
+          </div>
+          <div class="rectangles-container">
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/empanada.jpg" alt="Empanada" class="inside-img">
+              <h3>EMPANADA</h3>
+              <p>Classic Filipino pastry stuffed with meat fillings.</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/bibingka.png" alt="Bibingka" class="inside-img">
+              <h3>BIBINGKA</h3>
+              <p>Classic rice cake topped with cheese and salted egg, baked Baryo-style!</p>
+            </div>
+            <div class="rectangle">
+              <div class="price-tag">₱120</div>
+              <label class="heart-icon">
+                <input type="checkbox" class="heart-check">
+                <span>❤</span>
+              </label>
+              <img src="img/ube.png" alt="Ube" class="inside-img">
+              <h3>UBE CHEESE BREAD</h3>
+              <p>Soft ube-infused pandesal filled with melty cheese.</p>
+            </div>
+          </div>
+        </div>
+        <label for="pastryToggle" class="toggle-btn"></label>
+      </div>
+
+      <div class="note-section" id="note">
+        <div class="note-banner">
+          <h2>PLEASE READ</h2>
+        </div>
+        <div class="note-box">
+          <ul>
+            <li>Most drinks feature locally sourced Arabica and Robusta beans.</li>
+            <li>Specialty blends may include Liberica (Kapeng Barako) or Excelsa for added depth.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <img src="img/Baryobeans.png" alt="Baryo Beans Logo" class="footer-logo">
+        <p class="footer-copy">© 2025 baryobeans. Managed by Jerome & Ali. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3>ABOUT BARYO BEANS</h3>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Meet the Team</a></li>
+            <li><a href="#">Café Values</a></li>
+            <li><a href="#">Work With Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>BREWS AND BITES</h3>
+          <ul>
+            <li><a href="#coffee">Coffee Creations</a></li>
+            <li><a href="#tea">Non-Coffee Sips</a></li>
+            <li><a href="#pastry">Breads & Pastries</a></li>
+            <li><a href="#note">Menu Notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>COMMUNITY & EVENTS</h3>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Promos & Perks</a></li>
+            <li><a href="#">Find Us</a></li>
+            <li><a href="#">Tambay & Activities</a></li>
+          </ul>
+        </div> 
+      </div>
+      <div class="footer-socials-section">
+        <h3>FOLLOW US ON OUR SOCIALS</h3>
+        <div class="footer-socials">
+          <div class="social-icons">
+            <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="img/tiktok.png" alt="TikTok"></a>
+            <a href="#"><img src="img/youtube.png" alt="YouTube"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+.hero {
+  height: 65vh;   
+  background: url("img/beansbg.jpg") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-top: 70px; 
+}
+
+.hero-content h1 {
+  font-size: 24px;
+}
+
+.hero-content p {
+  font-size: 14px;
+}
+
+.nav-bar-container {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 92%;
+  max-width: 500px;
+  height: 50px;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.logo {
+  flex: 0 0 auto;
+  margin-right: 10px;
+}
+
+.logo img {
+  max-height: 30px;
+  width: auto;
+}
+
+.nav-links {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  min-width: 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.search-icon {
+  flex: 0 0 auto;
+  margin-left: 3px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transform: translateY(6px); 
+}
+
+.menu-box {
+  width: 95%;
+  padding: 15px;
+}
+
+.rectangles-container {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+
+.rectangle {
+  scroll-snap-align: start;
+}
+
+.inside-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.footer-container {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.footer-links {
+  flex-direction: column;
+  gap: 10px;
+}
